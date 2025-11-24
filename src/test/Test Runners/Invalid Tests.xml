@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="InValid Tests Suite">
+    <test name="InValid Tests">
+        <classes>
+            <class name="RestfulBookerApis.InValidTcs.NegativeTCs"/>
+
+        </classes>
+    </test>
+</suite>

@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Valid Tests Suite">
+  <test name="Valid Tests">
+    <classes>
+      <class name="RestfulBookerApis.ValidTcs.Positivetcs"/>
+
+    </classes>
+  </test>
+</suite>

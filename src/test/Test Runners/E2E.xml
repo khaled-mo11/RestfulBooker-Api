@@ -1,0 +1,8 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="E2E Suite">
+    <test name="End To End Tests">
+        <classes>
+            <class name="RestfulBookerApis.E2E.EndToEnd"/>
+        </classes>
+    </test>
+</suite>
